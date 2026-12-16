@@ -1,0 +1,32 @@
+{
+  "title": "Generic sample episode (fictional)",
+  "shots": [
+    {
+      "id": "ep01-s01",
+      "duration": 4,
+      "start": "A courier stands at a closed gate, parcel in both hands",
+      "action": "She pushes the gate open with her shoulder and steps through",
+      "end": "She is inside the courtyard, gate swinging shut behind her",
+      "camera": "tracking shot following her through the gate",
+      "continuity": "opening shot"
+    },
+    {
+      "id": "ep01-s02",
+      "duration": 5,
+      "start": "The courier crosses the courtyard toward a stone table",
+      "action": "She sets the parcel down, unties the string, and lifts the lid",
+      "end": "A brass key glints inside the open parcel",
+      "camera": "slow dolly-in from medium shot to close-up",
+      "continuity": "same courtyard, seconds after s01; gate now closed in background"
+    },
+    {
+      "id": "ep01-s03",
+      "duration": 4,
+      "start": "Close-up of the brass key on the table",
+      "action": "Her hand picks up the key and turns it over twice",
+      "end": "She closes her fist around the key and looks up",
+      "camera": "static close-up, then tilt up to her face",
+      "continuity": "match cut from s02 parcel interior"
+    }
+  ]
+}

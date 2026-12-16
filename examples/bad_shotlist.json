@@ -1,0 +1,6 @@
+{
+  "shots": [
+    {"id": "bad-01", "duration": 10, "action": "subtle motion, hair sways gently"},
+    {"id": "bad-02", "duration": 2, "start": "a room", "action": "静态画面", "end": "same room"}
+  ]
+}
