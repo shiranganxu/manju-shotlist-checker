@@ -46,6 +46,12 @@ class TestChecker(unittest.TestCase):
         issues = sc.check_shotlist({"shots": [GOOD, GOOD]})
         self.assertTrue(any("duplicate" in i.message for i in issues))
 
+    def test_chinese_weak_motion_camera_words(self):
+        for word in ("静镜", "微推", "缓推", "缓拉", "定格", "灯晃"):
+            shot = dict(GOOD, camera=word)
+            issues = sc.check_shotlist({"shots": [shot]})
+            self.assertTrue(any("weak-motion" in i.message for i in issues), word)
+
     def test_cli_exit_codes_on_examples(self):
         here = Path(__file__).resolve().parents[1]
         self.assertEqual(sc.main([str(here / "examples/sample_shotlist.json")]), 0)

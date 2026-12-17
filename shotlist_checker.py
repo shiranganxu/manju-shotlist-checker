@@ -26,6 +26,7 @@ WEAK_MOTION_PHRASES = (
     "subtle motion", "small motion", "slight movement", "gentle sway",
     "almost static", "mostly static", "static image", "paper cutout",
     "微动", "轻微晃动", "小幅动作", "静态", "纸片", "几乎不动", "微微动",
+    "静镜", "微推", "缓推", "缓拉", "定格", "灯晃",
 )
 ACTION_FIELDS = ("start", "action", "end")
 
